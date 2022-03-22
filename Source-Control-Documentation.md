@@ -1,5 +1,3 @@
-# Documentation of Source Control
-
 ## What is GitHub?
 GitHub is a full project and code repository management system. Its main feature is the code repository system, but it also provides features for project task tracking and wiki.
 It uses a .gitignore file, that specifies which files would not be included when the project source files are checked in.
