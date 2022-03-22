@@ -6,7 +6,7 @@ Content to be added.
 
 ## Relevant
 - [[GitHub Standards]]
-- [[GitHub Wiki Standards]]
+- [[Source Control Documentation]]
 - [[Docker]]
 - [[Toolset]]
 
