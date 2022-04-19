@@ -18,12 +18,14 @@ https://www.docker.com/
 For those who aren't too familiar with the command line. GitHub Desktop | Simple collaboration from your desktop
 [https://desktop.github.com/](https://desktop.github.com/)
 
+## LINQPad
+[www.linqpad.net](https://www.linqpad.net/)
+
 ### Microsoft SQL Server Management Studio
 [https://docs.microsoft.com/en-us/sql/ssms](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms)
 
 ### MySQL Workbench
 [https://www.mysql.com/products/workbench/](https://www.mysql.com/products/workbench/)
-
 
 ### Notepad++
 A lightweight code editor with comprehensive features and syntax highlighting for a large range of languages.
