@@ -1,5 +1,5 @@
 ### Atom Editor
-Not the most efficient editor, but renders Markup nicely. Alternatives to consider include Visual Studio Code and Notepad++. [https://atom.io/](https://atom.io)
+Not the most efficient editor, but renders Markup nicely. Alternatives to consider include Visual Studio Code and Notepad++. Important: Atom will no longer be supported officially after April 2023. [https://atom.io/](https://atom.io)
 
 ### Azure Storage Explorer
 Manage your cloud storage on Azure. Upload, download, and manage Azure Storage blobs, files, queues, and tables, as well as Azure Data Lake Storage entities and Azure managed disks. Configure storage permissions and access controls, tiers, and rules.
@@ -15,6 +15,10 @@ https://www.docker.com/
 ### GitHub Desktop
 For those who aren't too familiar with the command line. GitHub Desktop | Simple collaboration from your desktop.
 [https://desktop.github.com/](https://desktop.github.com/)
+
+### Kate Editor
+A lightweight and good alternative to Atom.
+[https://kate-editor.org/en-gb/]
 
 ### Microsoft SQL Server Management Studio
 [https://docs.microsoft.com/en-us/sql/ssms](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms)
