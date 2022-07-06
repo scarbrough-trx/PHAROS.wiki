@@ -1,5 +1,3 @@
-# Docker
-
 A Docker container is a portable image that can run as a sandboxed process on a local system or a server. Containers can be managed through the Docker Dashboard application. As such, a Docker container will require its own configurations and script that enable it to run as intended.
 
 We are using Docker because it enables developers to get started with existing projects relatively quickly.
