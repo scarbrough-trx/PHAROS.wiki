@@ -20,7 +20,7 @@ docker run -d -p 80:80 docker/getting-started
 Navigate the browser to http://localhost to view the site.
 
 
-## Creating and Image From an Existing Project
+## Creating an Image From an Existing Project
 Essentially it's a process of creating whatever project or application, as would be done normally. To make this into a Docker image, a 'Dockerfile' is added to the project. It might look something like:
 
 ```
