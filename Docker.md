@@ -120,6 +120,40 @@ The following command will initialise the database, configuring it to have the n
 ```
 docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=TestDB123" -p 1433:1433 --name testdb -v test-datastore:/var/opt/mssql -d mcr.microsoft.com/mssql/server:2019-latest
 ```
+
+In order to get a .NET application working with a SQL Server running as a Docker image, it might be necessary to use 'host.docker.internal' in the connection string as the host name, e.g.
+
+```
+"ConnectionStrings": {
+  "DefaultConnection": "Server=host.docker.internal;Initial Catalog=dockertest;Integrated Security=false;User ID=SA;Password=StandardPass56"
+}
+```
+
+If, for some reason, the project references an older database connection in *Connected Services* and *Secrets.json*, these must be removed, as the application will otherwise revert to that.
+
+As for the *docker-compose.yml* configuration, this seems to work:
+
+```
+version: '3.4'
+
+services:
+  dotnet-core-6-mvc:
+    image: ${DOCKER_REGISTRY-}dotnetcore6mvc
+    build:
+      context: .
+      dockerfile: Test-MVC/Dockerfile
+
+  DockerSqlServerNew:
+    image: mcr.microsoft.com/mssql/server
+    environment:
+    - SA_PASSWORD=StandardPass56
+    - ACCEPT_EULA=Y
+    ports:
+    - "1443:1433"
+```
+
+After running '*docker-compose build*' and '*docker-compose up*', the Docker registry should list a container that includes the DB service with the application.
+
 ----
 ## Docker and Visual Studio
 The first step is to set up Docker support in the Visual Studio project:
