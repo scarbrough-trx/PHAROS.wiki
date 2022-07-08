@@ -26,6 +26,31 @@ Get-Help -Name *user*
 ```
 
 ----
+## PowerShell Help
+The information about a command is presented in very much the same way as with the Linux command line, by default.
+
+```Get-Help [command]```
+  
+or:
+```[command] -?```
+
+More comprehensive information can be displayed by appending the following to the Get-Help command:
+- Examples
+- Detailed
+- Full
+- Online
+- ShowWindow
+
+e.g.
+```
+Get-Help Get-Host -Full
+```
+
+In PowerShell ISE, the '*-ShowWindow*' option will display the full help page in a new window.
+
+We might want to update the help files. Use the '*Update-Help*' command to do this.
+
+----
 ## Getting Execution Information
 Sometimes we want information related to the execution of a .NET object and/or the errors returned. The following parameters are available:
 - Debug
