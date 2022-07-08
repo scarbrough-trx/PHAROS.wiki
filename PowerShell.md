@@ -62,3 +62,26 @@ Clear-Variable -Name [name]
 Remove-Variable -Name [name]
 ```
 
+----
+## Pipelines
+As with UNIX and Linux command lines, PowerShell enables us to pipe I/O between commands and files. Here we have a series of commands connected by at least one pipeline character ('|'), with input being passed from left to right.
+The difference here is that we're passing objects, not text, and the data can be manipulated before it's passed to a command.
+
+e.g.
+
+```
+Get-Service | Export-Csv C:\temp\services.csv 
+```
+
+But the above is what we'd use to pass data from one command to another. If we want to send the output in ASCII format to a file, PowerShell enables that in the same way as on a Linux system, using '>>'. e.g.
+
+```
+PS C:\Users\Emma> Get-Host >> C:\Users\Emma\Documents\myhost.txt
+```
+
+The data objects returned by a command can be queried:
+- Sort-Object
+- Select-Object
+- Group-Object
+- Measure-Object
+- Compare-Object
