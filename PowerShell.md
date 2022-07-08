@@ -51,7 +51,7 @@ Variables, as we already know, are regions of memory that exist within a process
 
 To create a variable, and to read the value stored in it:
 ```
-$myVariable = GetHost
+$myVariable = Get-Host
 $myVariable
 ```
 
