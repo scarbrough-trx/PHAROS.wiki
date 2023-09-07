@@ -1,4 +1,4 @@
-## .NET API ROLE-BASED ACCESS CONTROL
+## .NET API Role-Based Access Control, Using Microsoft Graph
 
 ### 1. CONFIGURATION / APPSETTINGS
 The following need to be added to the appsettings file:
