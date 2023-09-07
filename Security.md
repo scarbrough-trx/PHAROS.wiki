@@ -1,6 +1,6 @@
 ## .NET API Role-Based Access Control, Using Microsoft Graph
 
-### 1. CONFIGURATION / APPSETTINGS
+### 1. Configuration and Appsettings
 The following need to be added to the appsettings file:
 
 ```
@@ -21,7 +21,7 @@ The following need to be added to the appsettings file:
 ```
 
 
-### 2. DEPENDENCIES AND ASSEMBLY REFERENCES
+### 2. Assembly References
 The following NuGet packages are required:
 - Microsoft.Identity.Web
 - Microsoft.Identity.Client
